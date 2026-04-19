@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Governance</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <h1>Harvard Admin Explorer</h1>
+    <ul>
+        <li><a href="../index.html">Home</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Governance Structure</h2>
+</section>
+
+<!-- CONTENT -->
+<section class="cards" id="governance-container"></section>
+
+<!-- SCRIPTS -->
+<script src="/scripts/fetchData.js"></script>
+
+<script>
+async function renderGovernance() {
+    const data = await loadData();
+
+    console.log(data); // 🔍 DEBUG (check console)
+
+    const container = document.getElementById("governance-container");
+
+    data.governance.forEach(item => {
+        const card = `
+            <div class="card">
+                <h3>${item.name}</h3>
+                <a href="${item.link}" target="_blank">Visit Official Page</a>
+            </div>
+        `;
+        container.innerHTML += card;
+    });
+}
+
+renderGovernance();
+</script>
+
+</body>
+</html>

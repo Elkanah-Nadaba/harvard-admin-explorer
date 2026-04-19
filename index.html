@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harvard Administration Structure</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href=
+    "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>Harvard Admin</h2>
+        <ul>
+            <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="pages/governance.html"><i class="fas fa-landmark"></i> Governance</a></li>
+            <li><a href="pages/president.html"><i class="fas fa-user"></i> President</a></li>
+            <li><a href="pages/provost.html"><i class="fas fa-user-graduate"></i> Provost</a></li>
+            <li><a href="pages/schools.html"><i class="fas fa-school"></i> Schools</a></li>
+            <li><a href="pages/structure.html"><i class="fas fa-sitemap"></i> Structure</a></li>
+        </ul>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <h1>Dashboard</h1>
+        </header>
+
+        <section class="hero">
+            <h2>Explore Harvard Administration</h2>
+            <p>Search leadership, governance, and schools</p>
+
+            <input 
+                type="text" 
+                id="searchInput" 
+                placeholder="Search eg. law and press Enter..." 
+                class="search-bar"
+            />
+        </section>
+
+        <section class="cards" id="search-results"></section>
+
+    </main>
+
+</div>
+
+<script src="scripts/fetchData.js"></script>
+<script src="scripts/search.js"></script>
+
+<footer class="footer">
+    <p>© 2026 Harvard Admin Explorer | Academic Project</p>
+    <p>Developer: Elkana Nadaba_ece2026</p>
+</footer>
+
+</body>
+
+
+</html>

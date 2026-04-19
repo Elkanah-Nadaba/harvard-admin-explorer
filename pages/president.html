@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>President</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <h1>Harvard Admin Explorer</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="governance.html">Governance</a></li>
+            <li><a href="provost.html">Provost</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTENT -->
+    <section class="hero">
+        <h2>Office of the President</h2>
+        <p>Chief Executive Leadership of Harvard University</p>
+    </section>
+
+    <section class="cards">
+
+        <div class="card">
+            <h3>President</h3>
+            <p id="president-name"></p>
+            <a id="president-link" target="_blank">
+                Visit Official Page
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Office of the President</h3>
+            <p>Leadership and strategic direction</p>
+            <a href="https://www.harvard.edu/president/" target="_blank">
+                Learn More
+            </a>
+        </div>
+
+    </section>
+
+    <script src="/scripts/fetchData.js"></script>
+
+    <script>
+        async function renderPresident() {
+            const data = await loadData();
+
+            document.getElementById("president-name").innerText = data.president.name;
+            document.getElementById("president-link").href = data.president.link;
+        }
+
+        renderPresident();
+    </script>
+
+</body>
+</html>

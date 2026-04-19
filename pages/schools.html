@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Schools</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <h1>Harvard Admin Explorer</h1>
+    <ul>
+        <li><a href="../index.html">Home</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h2>Harvard Schools</h2>
+</section>
+
+<section class="cards" id="schools-container"></section>
+
+<script src="/scripts/fetchData.js"></script>
+
+<script>
+async function renderSchools() {
+    const data = await loadData();
+    const container = document.getElementById("schools-container");
+
+    data.schools.forEach(school => {
+        const card = `
+            <div class="card">
+                <h3>${school.name}</h3>
+                <a href="${school.link}" target="_blank">Visit School</a>
+            </div>
+        `;
+        container.innerHTML += card;
+    });
+}
+
+renderSchools();
+</script>
+
+</body>
+</html>

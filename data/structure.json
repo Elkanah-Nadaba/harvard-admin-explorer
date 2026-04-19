@@ -1,0 +1,34 @@
+{
+  "president": {
+    "name": "Alan M. Garber",
+    "link": "https://www.harvard.edu/president/"
+  },
+  "provost": {
+    "name": "John F. Manning",
+    "link": "https://provost.harvard.edu/"
+  },
+  "governance": [
+    {
+      "name": "Harvard Corporation",
+      "link": "https://www.harvard.edu/about/leadership-and-governance/"
+    },
+    {
+      "name": "Board of Overseers",
+      "link": "https://www.harvard.edu/about/leadership-and-governance/"
+    }
+  ],
+  "schools": [
+    {
+      "name": "Harvard Business School",
+      "link": "https://www.hbs.edu"
+    },
+    {
+      "name": "Harvard Law School",
+      "link": "https://hls.harvard.edu"
+    },
+    {
+      "name": "Harvard Medical School",
+      "link": "https://hms.harvard.edu"
+    }
+  ]
+}
